@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Cloud Resume</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <h1>Your Name</h1>
+  <p>Cloud / IT Services Resume Project</p>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Write 2–3 sentences about yourself.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>AWS Basics</li>
+      <li>Networking</li>
+      <li>Python</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Visitor Counter</h2>
+    <p>Visitors: <span id="counter">Loading...</span></p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

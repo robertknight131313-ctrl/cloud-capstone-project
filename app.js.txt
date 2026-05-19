@@ -1,0 +1,1 @@
+document.getElementById("counter").innerText = "0 (coming soon)";
